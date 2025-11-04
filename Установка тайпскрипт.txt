@@ -1,0 +1,19 @@
+npm init -y 
+
+npm i -D typescript
+
+npx tsc --init  
+
+npx tsc  - компиляция  
+
+
+ "sourceMap": true,
+    "declaration": false,
+    "declarationMap": false для нормальной работы без export
+
+
+npm i -D eslint  установка eslint
+
+npm i -D @typescript-eslint/parser
+
+npm i -D @typescript-eslint/eslint-plugin
